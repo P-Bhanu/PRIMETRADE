@@ -153,9 +153,3 @@ jupyter
 
 Install all: `pip install pandas numpy matplotlib seaborn scikit-learn jupyter`
 
----
-
-## Submission
-**Role:** Data Science / Analytics Intern — Round-0  
-**Company:** Primetrade.ai  
-**Contact:** sonika@primetrade.ai
